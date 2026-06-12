@@ -1,0 +1,76 @@
+/* Dark theme */
+[data-theme="dark"] {
+    color-scheme: dark;
+
+    /* Surfaces */
+    --bg: #0A0F1F;
+    --bg-alt: #102A43;
+    --bg-gradient: linear-gradient(180deg, #0A0F1F 0%, #102A43 50%, #0A0F1F 100%);
+    --surface-card: rgba(16, 42, 67, 0.65);
+    --surface-card-hover: rgba(20, 50, 78, 0.75);
+    --surface-elevated: #132338;
+    --glass: rgba(16, 42, 67, 0.55);
+    --glass-border: rgba(255, 255, 255, 0.08);
+
+    /* Text */
+    --text-heading: #FFFFFF;
+    --text-body: #CBD5E1;
+    --text-caption: #94A3B8;
+    --text-muted: #94A3B8;
+    --accent-text: #D4AF37;
+
+    /* Nav */
+    --nav-bg: rgba(10, 15, 31, 0.88);
+    --nav-bg-scrolled: rgba(10, 15, 31, 0.96);
+    --nav-border: rgba(255, 255, 255, 0.06);
+    --nav-link: #FFFFFF;
+    --nav-link-hover: #D4AF37;
+
+    /* Borders & shadows */
+    --border: rgba(203, 213, 225, 0.12);
+    --border-strong: rgba(203, 213, 225, 0.22);
+    --shadow: 0 4px 32px rgba(0, 0, 0, 0.35);
+    --shadow-md: 0 8px 40px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.5);
+    --shadow-hover: 0 16px 48px rgba(0, 0, 0, 0.45);
+    --shadow-gold: 0 8px 40px rgba(212, 175, 55, 0.2);
+    --shadow-cyan: 0 8px 40px rgba(0, 212, 255, 0.15);
+
+    /* Accent fills */
+    --accent-bg: rgba(212, 175, 55, 0.1);
+    --accent-glow: rgba(212, 175, 55, 0.22);
+    --accent-light: rgba(212, 175, 55, 0.14);
+    --ai-cyan-light: rgba(0, 212, 255, 0.1);
+
+    /* Mega menu */
+    --mega-menu-bg: rgba(5, 15, 35, 0.98);
+    --mega-menu-border: rgba(212, 175, 55, 0.15);
+    --mega-menu-shadow: 0 24px 64px rgba(0, 0, 0, 0.55);
+    --mega-card-bg: rgba(255, 255, 255, 0.03);
+    --mega-card-border: rgba(255, 255, 255, 0.06);
+    --mega-card-title: #FFFFFF;
+    --mega-card-desc: #94A3B8;
+
+    /* Forms */
+    --input-bg: rgba(16, 42, 67, 0.85);
+    --input-border: rgba(203, 213, 225, 0.15);
+    --input-text: #FFFFFF;
+    --input-placeholder: #94A3B8;
+
+    /* Glow ambient */
+    --glow-opacity: 0.12;
+
+    /* Legacy aliases */
+    --primary: #102A43;
+    --secondary: #0A0F1F;
+    --card: var(--surface-card);
+    --card-solid: #132338;
+    --card-h: var(--surface-card-hover);
+    --light: #FFFFFF;
+    --muted: var(--text-body);
+    --subtle: var(--text-caption);
+    --text: #FFFFFF;
+    --heading-color: #FFFFFF;
+    --body-color: #CBD5E1;
+    --caption-color: #94A3B8;
+}

@@ -1,0 +1,84 @@
+/* Responsive breakpoints: 480 / 768 / 992 / 1200 */
+
+@media (max-width: 1200px) {
+    nav {
+        padding-left: 3rem !important;
+        padding-right: 3rem !important;
+    }
+}
+
+@media (max-width: 992px) {
+    nav, nav.scrolled {
+        padding-left: 2rem !important;
+        padding-right: 2rem !important;
+    }
+
+    section {
+        padding-left: 2rem !important;
+        padding-right: 2rem !important;
+    }
+
+    .nav-links,
+    .nav-cta,
+    .nav-actions .nav-cta {
+        display: none;
+    }
+
+    .mobile-btn {
+        display: flex !important;
+    }
+}
+
+@media (max-width: 768px) {
+    nav, nav.scrolled {
+        padding-left: 1.25rem !important;
+        padding-right: 1.25rem !important;
+        height: 72px !important;
+    }
+
+    section {
+        padding: 4rem 1.25rem !important;
+    }
+
+    .sec-header h2 {
+        font-size: 1.75rem;
+    }
+
+    .srv-info h3 {
+        font-size: 1.75rem !important;
+    }
+
+    .impact-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 1rem !important;
+    }
+}
+
+@media (max-width: 480px) {
+    section {
+        padding: 3rem 1rem !important;
+    }
+
+    .sec-header h2 {
+        font-size: 1.5rem;
+    }
+
+    .impact-grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    .nav-cta {
+        font-size: 0.7rem;
+        padding: 0.65rem 1rem !important;
+    }
+}
+
+@media (min-width: 993px) {
+    .mobile-btn {
+        display: none !important;
+    }
+
+    .mobile-menu {
+        display: none !important;
+    }
+}

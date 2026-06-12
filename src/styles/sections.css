@@ -1,0 +1,314 @@
+/* Section-specific theme harmonization */
+
+.hero,
+.hero-executive,
+.hero-cinematic {
+    background: var(--bg);
+    transition: background var(--duration-normal) var(--ease-smooth);
+}
+
+[data-theme="dark"] .hero-executive,
+[data-theme="dark"] .hero-cinematic {
+    background: var(--primary);
+}
+
+[data-theme="light"] .hero-executive,
+[data-theme="light"] .hero-cinematic {
+    background: linear-gradient(160deg, #FAFBFC 0%, #F1F5F9 100%);
+}
+
+.cta-section,
+.cta-box {
+    background: var(--bg-alt);
+}
+
+[data-theme="dark"] .cta-section,
+[data-theme="dark"] .cta-box {
+    background: var(--primary);
+}
+
+[data-theme="dark"] .advisory .sec-header h2,
+[data-theme="dark"] .advisory .sec-header p,
+[data-theme="dark"] .advisory-main > p,
+[data-theme="dark"] .advisory-services h3,
+[data-theme="dark"] .advisory-approach h3 {
+    color: #FFFFFF;
+}
+
+[data-theme="dark"] .advisory-services li {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+[data-theme="light"] .advisory .sec-header h2,
+[data-theme="light"] .advisory .sec-header p {
+    color: var(--text-heading);
+}
+
+[data-theme="light"] .advisory .sec-header p {
+    color: var(--text-body);
+}
+
+/* Inner pages */
+.about-page,
+.contact-page,
+.services-page,
+.why-ipa-page,
+.person-page,
+.service-detail-page {
+    background: var(--bg);
+    min-height: 100vh;
+}
+
+.about-hero-overlay,
+.contact-hero-overlay,
+.services-hero-overlay {
+    background: linear-gradient(160deg, rgba(16, 42, 67, 0.75) 0%, rgba(16, 42, 67, 0.6) 100%);
+}
+
+[data-theme="light"] .about-hero-overlay,
+[data-theme="light"] .contact-hero-overlay {
+    background: linear-gradient(160deg, rgba(16, 42, 67, 0.82) 0%, rgba(16, 42, 67, 0.65) 100%);
+}
+
+.about-hero-content h1,
+.contact-hero-content h1,
+.services-hero-content h1 {
+    color: #FFFFFF !important;
+}
+
+.about-hero-content p,
+.contact-hero-content p,
+.services-hero-content p {
+    color: rgba(255, 255, 255, 0.85) !important;
+}
+
+.foundation-card,
+.about-value-card {
+    background: var(--surface-card);
+    border: 1px solid var(--border);
+}
+
+.section-divider {
+    background: transparent;
+}
+
+.section-divider-line {
+    background: linear-gradient(90deg, transparent, var(--accent-gold), var(--ai-cyan), transparent);
+    opacity: 0.5;
+}
+
+[data-theme="light"] section {
+    color: var(--text-body);
+}
+
+/* ── Cinematic hero effects ── */
+.hero-executive {
+    min-height: 100vh;
+    padding: 9rem 6rem 5rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-executive-bg {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.hero-particles-canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.5;
+}
+
+.hero-ai-mesh {
+    position: absolute;
+    inset: 0;
+    background-image:
+        radial-gradient(circle at 20% 30%, rgba(0, 212, 255, 0.08) 0%, transparent 45%),
+        radial-gradient(circle at 80% 70%, rgba(212, 175, 55, 0.06) 0%, transparent 40%),
+        linear-gradient(rgba(0, 212, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 212, 255, 0.03) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+}
+
+.hero-chart-lines {
+    position: absolute;
+    bottom: 15%;
+    left: 5%;
+    right: 5%;
+    height: 80px;
+    opacity: 0.15;
+    background: repeating-linear-gradient(
+        90deg,
+        transparent,
+        transparent 40px,
+        var(--accent-gold) 40px,
+        var(--accent-gold) 41px
+    );
+}
+
+.hero-light-sweep {
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 60%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.04), transparent);
+    animation: heroSweep 8s ease-in-out infinite;
+}
+
+@keyframes heroSweep {
+    0%, 100% { left: -100%; }
+    50% { left: 150%; }
+}
+
+.hero-executive .hero-container {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-executive .stat-number {
+    color: var(--accent-gold);
+    font-family: var(--font-display);
+}
+
+/* ── AI Innovation ── */
+.ai-innovation {
+    position: relative;
+    padding: 7rem 5rem;
+    overflow: hidden;
+}
+
+.ai-innovation-bg {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.ai-network-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(rgba(0, 212, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 212, 255, 0.04) 1px, transparent 1px);
+    background-size: 40px 40px;
+    opacity: 0.5;
+}
+
+.ai-innovation-container {
+    position: relative;
+    z-index: 1;
+    max-width: var(--container-max);
+    margin: 0 auto;
+}
+
+.ai-innovation-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.ai-capabilities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.25rem;
+}
+
+.ai-capability-card {
+    position: relative;
+    padding: 1.5rem;
+    border-radius: var(--radius-lg);
+    text-align: center;
+    overflow: hidden;
+}
+
+.ai-capability-icon {
+    width: 48px;
+    height: 48px;
+    margin: 0 auto 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-md);
+    background: var(--ai-cyan-light);
+    border: 1px solid rgba(0, 212, 255, 0.2);
+}
+
+.ai-capability-icon svg {
+    stroke: var(--ai-cyan);
+    width: 24px;
+    height: 24px;
+}
+
+.ai-capability-card h4 {
+    color: var(--text-heading);
+    font-size: 0.95rem;
+}
+
+/* ── Impact section ── */
+.impact-section {
+    padding: 5rem 4rem;
+    background: var(--bg-alt);
+}
+
+.impact-container {
+    max-width: var(--container-max);
+    margin: 0 auto;
+}
+
+/* ── Team executive cards ── */
+.team-card-executive {
+    border-radius: var(--radius-lg);
+    padding: 2.25rem 1.75rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.team-card-executive::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--accent-gold), var(--ai-cyan));
+    transform: scaleX(0);
+    transition: transform var(--duration-slow) var(--ease-out-expo);
+}
+
+.team-card-executive:hover::before {
+    transform: scaleX(1);
+}
+
+.team-card-executive .team-avatar {
+    border: 3px solid var(--accent-gold);
+    box-shadow: 0 0 0 4px var(--accent-bg);
+}
+
+@media (max-width: 992px) {
+    .hero-executive {
+        padding: 8rem 2rem 4rem;
+        min-height: auto;
+    }
+
+    .ai-innovation {
+        padding: 5rem 2rem;
+    }
+
+    .impact-section {
+        padding: 4rem 2rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hero-light-sweep {
+        animation: none;
+    }
+
+    .hero-particles-canvas {
+        display: none;
+    }
+}

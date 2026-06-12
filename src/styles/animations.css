@@ -1,0 +1,158 @@
+/* Unified animation system */
+
+@keyframes revealUp {
+    from {
+        opacity: 0;
+        transform: translateY(var(--move-md));
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes revealScale {
+    from {
+        opacity: 0;
+        transform: scale(0.96);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Legacy section-animate (keep working) */
+.section-animate {
+    opacity: 0;
+    transform: translateY(20px);
+    transition:
+        opacity var(--duration-reveal) var(--ease-out-expo),
+        transform var(--duration-reveal) var(--ease-out-expo);
+}
+
+.section-animate.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.section-animate-scale {
+    opacity: 0;
+    transform: scale(0.95);
+    transition:
+        opacity 0.8s var(--ease-out-expo),
+        transform 0.8s var(--ease-out-expo);
+}
+
+.section-animate-scale.visible {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.hero-animate {
+    opacity: 0;
+    transform: translateY(24px);
+    transition:
+        opacity var(--duration-reveal) var(--ease-out-expo),
+        transform var(--duration-reveal) var(--ease-out-expo);
+}
+
+.hero-animate.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.hero-animate-scale {
+    opacity: 0;
+    transform: scale(0.96);
+    transition:
+        opacity 0.9s var(--ease-out-expo),
+        transform 0.9s var(--ease-out-expo);
+}
+
+.hero-animate-scale.visible {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* AnimateOnScroll component */
+.animate-on-scroll {
+    opacity: 0;
+    transition:
+        opacity var(--duration-reveal) var(--ease-out-expo),
+        transform var(--duration-reveal) var(--ease-out-expo);
+}
+
+.aos-fade-up {
+    transform: translateY(var(--move-md));
+}
+
+.aos-fade-in {
+    transform: none;
+}
+
+.aos-scale-in {
+    transform: scale(0.96);
+}
+
+.aos-slide-left {
+    transform: translateX(var(--move-md));
+}
+
+.aos-visible.aos-fade-up,
+.aos-visible.aos-slide-left {
+    opacity: 1;
+    transform: translate(0, 0);
+}
+
+.aos-visible.aos-fade-in {
+    opacity: 1;
+}
+
+.aos-visible.aos-scale-in {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Page entrance */
+body.page-entered #root {
+    animation: fadeIn 0.4s var(--ease-out) forwards;
+}
+
+/* Hover lift utility */
+.hover-lift {
+    transition: transform var(--duration-normal) var(--ease-out), box-shadow var(--duration-normal) var(--ease-out);
+}
+
+.hover-lift:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-hover);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .section-animate,
+    .section-animate-scale,
+    .hero-animate,
+    .hero-animate-scale,
+    .animate-on-scroll {
+        opacity: 1 !important;
+        transform: none !important;
+    }
+
+    .impact-ring-fill {
+        transition: none !important;
+    }
+}
